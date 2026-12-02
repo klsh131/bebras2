@@ -1,0 +1,4 @@
+[functions.lookup]
+# 此查詢函式自行驗證學生學號與密碼，因此不使用 Supabase 使用者 JWT。
+# 請務必另外設定速率限制／失敗次數限制，並避免使用容易猜測的密碼。
+verify_jwt = false
